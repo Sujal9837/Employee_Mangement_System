@@ -6,7 +6,6 @@
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.2.x-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![React](https://img.shields.io/badge/React-18.x-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 A full-stack **Employee Management System** built with **Spring Boot** (REST API) and **React** (Frontend), enabling seamless CRUD operations on employee data with a clean, responsive UI.
 
@@ -278,15 +277,9 @@ Please make sure your code follows the existing style and includes appropriate t
 
 ---
 
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
----
-
 <div align="center">
 
-Made with ❤️ using Spring Boot & React
+Made with ME❤️ using Spring Boot & React
 
 ⭐ **Star this repo if you found it helpful!**
 
